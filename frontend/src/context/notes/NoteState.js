@@ -18,7 +18,6 @@ const NoteState = (props) => {
       },
     });
     const json = await response.json()
-    console.log(json)
     setNotes(json)
   }
   // Add a note
@@ -54,7 +53,6 @@ const NoteState = (props) => {
       },
     });
     const json = await response.json()
-    console.log(json)
 
     const newNotes = notes.filter((note) => note._id !== id);
     setNotes(newNotes);
@@ -73,7 +71,6 @@ const NoteState = (props) => {
     });
 
     const json = await response.json()
-    console.log(json)
 
     // Update state
     const newNotes = JSON.parse(JSON.stringify(notes));
